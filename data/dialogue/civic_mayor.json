@@ -1,0 +1,52 @@
+{
+  "npc_id": "civic_mayor",
+  "display_name": "Mayor Ruth Calder",
+  "lines": [
+    {"id": "ruth_tier_0a", "pool": "tier", "tier": 0, "expression": "warm",
+     "text": "Ruth Calder. Mayor, for my sins. Hold on, let me get your name down in my book. You're the one on the county road place? Have they got you on a telephone out there yet?"},
+    {"id": "ruth_tier_0b", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "Grab the other end of that table, would you? Ladies' Aid had the basement till four, and they always leave it like this. Chairs go against the north wall."},
+    {"id": "ruth_tier_1a", "pool": "tier", "tier": 1, "expression": "warm",
+     "text": "You came back. Most people come once, to be polite. Sit down a minute. The coffee's only been on since noon."},
+    {"id": "ruth_tier_1b", "pool": "tier", "tier": 1, "expression": "neutral",
+     "text": "Bill Kovac came by to look at the town hall boiler. I still call him the Kovac boy. I taught him long division. He did not care for long division."},
+    {"id": "ruth_tier_2a", "pool": "tier", "tier": 2, "expression": "firm",
+     "text": "I keep every letter we've sent the caretakers in a folder, in order. Bruce thinks I'm sentimental. Someday somebody's going to ask what this town asked for, and I'm going to hand them the folder."},
+    {"id": "ruth_tier_2b", "pool": "tier", "tier": 2, "expression": "neutral",
+     "text": "Road fund's down to ninety dollars and the county wants the bridge planks replaced by fall. I've written three times. I'm going down in person Monday, in my good coat."},
+    {"id": "ruth_tier_3a", "pool": "tier", "tier": 3, "expression": "neutral",
+     "text": "If you think I'd be some use on a committee, tell me which one and I'll go. I once ran a school board meeting in January with the furnace out. I can sit through anything."},
+    {"id": "ruth_tier_3b", "pool": "tier", "tier": 3, "expression": "concerned", "motion": "startle",
+     "text": "Oh! You startled me. No, I'm fine. I just sit in the car a minute some nights before I go in. The house is very quiet. Come on, walk me to the door."},
+
+    {"id": "ruth_choice_t3", "pool": "choice", "tier": 3, "expression": "neutral",
+     "text": "When the caretakers go, somebody's got to go down to the county and talk for us. I always figured that'd be me. Lately I'm not so sure. Who do you think?",
+     "choices": [
+       {"text": "You. They know you.",
+        "reply": "They do know me. Some days that's the trouble. All right. But you're coming along, and you're carrying the folder.",
+        "affection_delta": 2, "motion": "laugh"},
+       {"text": "Whoever the town votes for.",
+        "reply": "That's the right answer. I'd have marked it right on a test. I was hoping you'd say me, a little.",
+        "affection_delta": 3, "motion": "look_away"},
+       {"text": "Maybe me.",
+        "reply": "Well! Well. Then come to council Tuesday and sit up front where I can see you.",
+        "affection_delta": 1, "motion": "lean_in"}
+     ]},
+
+    {"id": "ruth_crisis_scandal", "pool": "sector_crisis", "requires": {"crisis": ["scandal"]}, "expression": "firm",
+     "text": "You'll have heard. Somebody in the clerk's office had a hand in the receipts. We're printing every figure in the Courier this week. Bruce offered to resign. I told him to sit down and add."},
+    {"id": "ruth_crisis_walkout", "pool": "sector_crisis", "requires": {"crisis": ["committee_walkout"]}, "expression": "concerned", "expression_wish": "tired",
+     "text": "Half the committee walked out last night. I've got eleven calls to make before supper. Can you come back Thursday? I'm sorry. Thursday."},
+    {"id": "ruth_crisis_drought", "pool": "sector_crisis", "requires": {"crisis": ["drought", "early_frost"]}, "expression": "concerned",
+     "text": "How are your fields holding up? Everybody's asking the extension man and he keeps saying wait. I asked him wait for what, and he went and found me a pamphlet."},
+
+    {"id": "ruth_seated_a", "pool": "seated", "expression": "neutral",
+     "text": "Second meeting, and I've learned Cecil Rourke takes four sugars in his coffee. You learn a lot about a man from four sugars. I've put it in the book."},
+    {"id": "ruth_active_ch0", "pool": "chapter_active", "requires": {"chapter": "farm_solvency"}, "expression": "warm",
+     "text": "How are we coming on the forty dollars? I'm not checking up on you. I'm checking up on you a little."},
+    {"id": "ruth_active_ch4", "pool": "chapter_active", "requires": {"chapter": "town_charter"}, "expression": "firm",
+     "text": "The county's sending a man in spring to go through our books. I've met him. He has a very small mustache. We'll have them balanced before he gets here."},
+    {"id": "ruth_outcome_ch3_failure", "pool": "chapter_outcome", "requires": {"chapter": "hotel_resort", "outcome": "failure"}, "expression": "concerned",
+     "text": "Vivian could have packed up with the backers. She didn't. She's down there running that motel with a coffee urn and a mop. You might stop in. Take her something from Hanna's."}
+  ]
+}

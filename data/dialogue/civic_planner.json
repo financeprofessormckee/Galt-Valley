@@ -1,0 +1,36 @@
+{
+  "npc_id": "civic_planner",
+  "display_name": "Bruce Sutter",
+  "lines": [
+    {"id": "bruce_tier_0a", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "Bruce Sutter, town clerk. If you've come about your property line, I have three surveys of it. Here, here and here. They disagree. I'm fairly sure which one is right."},
+    {"id": "bruce_tier_0b", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "Your place is assessed at eleven hundred dollars. In nineteen thirty-eight it was nine hundred, and nothing on it has been improved since. You're entitled to appeal. The form is blue."},
+    {"id": "bruce_tier_1a", "pool": "tier", "tier": 1, "expression": "warm", "motion": "nod",
+     "text": "You returned the form on time and filled in line nine. Nobody fills in line nine. I've been in this office thirty-one years. I'm going to use the good stamp."},
+    {"id": "bruce_tier_1b", "pool": "tier", "tier": 1, "expression": "neutral",
+     "text": "Ruth is my bridge partner on Tuesdays. She overbids. I've told her so for twenty years, and she has made, by my count, sixty-one percent of them."},
+    {"id": "bruce_tier_2a", "pool": "tier", "tier": 2, "expression": "neutral",
+     "text": "I'm not against Ruth's ideas. I'm against ideas that only work while Ruth is in the room. Most of hers work either way. I check."},
+    {"id": "bruce_tier_2b", "pool": "tier", "tier": 2, "expression": "neutral",
+     "text": "Objection one, the reserve is thin. Objection two, it's thinner in winter, when the road fund draws on it. I had a third objection. You seem to have dealt with it."},
+    {"id": "bruce_tier_3a", "pool": "tier", "tier": 3, "expression": "neutral",
+     "text": "If you need someone procedural on a committee, I'm available Tuesdays and Thursdays. Not Tuesday evenings. Tuesday evenings are bridge."},
+    {"id": "bruce_tier_3b", "pool": "tier", "tier": 3, "expression": "warm",
+     "text": "Helen Armitage stood at my permit counter at nineteen and asked why the forms went in that order. Nobody had ever asked. I lent her the 1911 statute. She brought it back Monday with the form corrected."},
+
+    {"id": "bruce_crisis_scandal", "pool": "sector_crisis", "requires": {"crisis": ["scandal"]}, "expression": "firm", "motion": "look_away", "expression_wish": "ashamed",
+     "text": "The irregularity was in the receipts book. My receipts book. Forty-one dollars over two seasons, never more than a dollar ten at a time. I offered Ruth my resignation as treasurer. She refused it."},
+    {"id": "bruce_crisis_walkout", "pool": "sector_crisis", "requires": {"crisis": ["committee_walkout"]}, "expression": "neutral",
+     "text": "Procedurally, a walkout isn't a vote. I've recorded who left, in what order and at what time. Two of them argued at the door over who would go first. I've recorded that as well."},
+
+    {"id": "bruce_seated_a", "pool": "seated", "expression": "neutral",
+     "text": "I've been appointed. I read the bylaws again last night. Twice. Please don't mention it to Ruth. She'll think I'm enjoying it."},
+    {"id": "bruce_active_ch1", "pool": "chapter_active", "requires": {"chapter": "emergency_caretaker"}, "expression": "neutral",
+     "text": "The review asks for one local seat restored. I looked it up: no town in this county has done it since the caretakers came. I've already prepared the form, in case we're first."},
+    {"id": "bruce_active_ch4", "pool": "chapter_active", "requires": {"chapter": "town_charter"}, "expression": "neutral",
+     "text": "The county's review has six criteria. I've drawn up a chart. I made two. This one's yours. Please don't fold it."},
+    {"id": "bruce_outcome_ch1_failure", "pool": "chapter_outcome", "requires": {"chapter": "emergency_caretaker", "outcome": "failure"}, "expression": "neutral",
+     "text": "'Extended.' Not 'made permanent.' Extended. I've underlined it in our copy. I intend to quote it back to them at every opportunity the bylaws allow."}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "npc_id": "forest_caretaker_a",
+  "display_name": "Lena Knudsen",
+  "lines": [
+    {"id": "lena_council_steady_a", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "Wind light, west. Humidity fair. Crews rested. Nothing to report."},
+    {"id": "lena_council_steady_b", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "Booker's crew cut the firebreak on the north line. Fast. Did it right. Tell him the second part."},
+    {"id": "lena_council_low", "pool": "council", "requires": {"council": "low"}, "expression": "neutral",
+     "text": "Crews angry and tired. I can work with angry. A tired man doesn't hear the whistle. Get them rest."},
+    {"id": "lena_council_high", "pool": "council", "requires": {"council": "high"}, "expression": "neutral",
+     "text": "Morale good. All three towers staffed. August coming."},
+    {"id": "lena_council_crisis", "pool": "council", "requires": {"council": "crisis"}, "expression": "neutral",
+     "text": "Southwest wind, forty hours, and the slope did the rest. We were thin on the north line. I want the north line funded before July."}
+  ]
+}

@@ -1,0 +1,656 @@
+[gd_scene format=3 uid="uid://dr5m0fj1hqu2y"]
+
+[ext_resource type="Script" uid="uid://dlibm34ywccf6" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Control" unique_id=1685157854]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ig7tw")
+
+[node name="MusicPlayer" type="AudioStreamPlayer" parent="."]
+
+[node name="MusicPlayerNext" type="AudioStreamPlayer" parent="."]
+
+[node name="CuePlayer" type="AudioStreamPlayer" parent="."]
+
+[node name="BackgroundTexture" type="TextureRect" parent="." unique_id=100000040]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+modulate = Color(0.72, 0.76, 0.76, 1)
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BackgroundTextureNext" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+modulate = Color(0.72, 0.76, 0.76, 0)
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BackgroundOverlay" type="ColorRect" parent="." unique_id=100000041]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.08, 0.11, 0.14, 0.3)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=100000001]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=100000002]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1121204019]
+layout_mode = 2
+disabled = true
+text = "End Season"
+
+[node name="YearLabel" type="Label" parent="VBoxContainer/HBoxContainer" unique_id=267238812]
+layout_mode = 2
+
+[node name="ActionPanel" type="VBoxContainer" parent="VBoxContainer" unique_id=100000010]
+layout_mode = 2
+
+[node name="CurrentSlotLabel" type="Label" parent="VBoxContainer/ActionPanel" unique_id=100000011]
+layout_mode = 2
+text = "This action: Weekday"
+
+[node name="SlotProgressLabel" type="Label" parent="VBoxContainer/ActionPanel" unique_id=100000012]
+layout_mode = 2
+text = "Slot 1 of 3"
+
+[node name="CalendarGrid" type="GridContainer" parent="VBoxContainer/ActionPanel" unique_id=100000030]
+layout_mode = 2
+columns = 4
+
+[node name="Week1Label" type="Label" parent="VBoxContainer/ActionPanel/CalendarGrid" unique_id=100000031]
+layout_mode = 2
+text = "Week 1
+○ ○ ○"
+
+[node name="Week2Label" type="Label" parent="VBoxContainer/ActionPanel/CalendarGrid" unique_id=100000032]
+layout_mode = 2
+text = "Week 2
+○ ○ ○"
+
+[node name="Week3Label" type="Label" parent="VBoxContainer/ActionPanel/CalendarGrid" unique_id=100000033]
+layout_mode = 2
+text = "Week 3
+○ ○ ○"
+
+[node name="Week4Label" type="Label" parent="VBoxContainer/ActionPanel/CalendarGrid" unique_id=100000034]
+layout_mode = 2
+text = "Week 4
+○ ○ ○"
+
+[node name="ButtonGrid" type="GridContainer" parent="VBoxContainer/ActionPanel" unique_id=100000020]
+layout_mode = 2
+columns = 4
+
+[node name="WorkOnFarmBtn" type="Button" parent="VBoxContainer/ActionPanel/ButtonGrid" unique_id=100000013]
+layout_mode = 2
+text = "Work on Farm"
+tooltip_text = "Diminishing-returns soil bonus: +2.0 × (1 − soil/100)"
+
+[node name="ExtractForestBtn" type="Button" parent="VBoxContainer/ActionPanel/ButtonGrid" unique_id=100000021]
+layout_mode = 2
+text = "Extract Forest"
+tooltip_text = "Tree stock −5, +$12 to forest savings, trust −0.5"
+
+[node name="ExtractFisheryBtn" type="Button" parent="VBoxContainer/ActionPanel/ButtonGrid" unique_id=100000022]
+layout_mode = 2
+text = "Extract Fishery"
+tooltip_text = "Fish stock −5, +$12 to fishery savings, trust −0.5"
+
+[node name="ExtractMineBtn" type="Button" parent="VBoxContainer/ActionPanel/ButtonGrid" unique_id=100000023]
+layout_mode = 2
+text = "Extract Mine"
+tooltip_text = "Mine capacity −2, +$25 to mine savings, trust −0.5 (requires open mine)"
+
+[node name="VisitTownBtn" type="Button" parent="VBoxContainer/ActionPanel/ButtonGrid" unique_id=100000024]
+layout_mode = 2
+text = "Visit Town"
+tooltip_text = "Trust +1"
+
+[node name="VisitHotelBtn" type="Button" parent="VBoxContainer/ActionPanel/ButtonGrid" unique_id=100000025]
+layout_mode = 2
+text = "Visit Hotel"
+tooltip_text = "Spend $30 from farm savings → trust +2, hotel savings +$30 (requires open hotel)"
+
+[node name="VisitMayorBtn" type="MenuButton" parent="VBoxContainer/ActionPanel/ButtonGrid" unique_id=100000026]
+layout_mode = 2
+text = "Visit Civic"
+tooltip_text = "Pick a civic local to visit (+5 affection, costs 1 action)"
+
+[node name="VisitForestRepBtn" type="MenuButton" parent="VBoxContainer/ActionPanel/ButtonGrid" unique_id=100000027]
+layout_mode = 2
+text = "Visit Forest"
+tooltip_text = "Pick a forest-eligible local to visit (+5 affection, costs 1 action)"
+
+[node name="VisitFisheryRepBtn" type="MenuButton" parent="VBoxContainer/ActionPanel/ButtonGrid" unique_id=100000028]
+layout_mode = 2
+text = "Visit Fishery"
+tooltip_text = "Pick a fishery-eligible local to visit (+5 affection, costs 1 action)"
+
+[node name="VisitMineRepBtn" type="MenuButton" parent="VBoxContainer/ActionPanel/ButtonGrid" unique_id=100000029]
+layout_mode = 2
+text = "Visit Mine"
+tooltip_text = "Pick a mine-eligible local to visit (+5 affection, costs 1 action)"
+
+[node name="TabContainer" type="TabContainer" parent="VBoxContainer" unique_id=100000003]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Summary" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=200000001]
+layout_mode = 2
+
+[node name="SummaryLabel" type="Label" parent="VBoxContainer/TabContainer/Summary" unique_id=200000002]
+layout_mode = 2
+text = "Advance a year to see summary."
+
+[node name="Fishery" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=201000001]
+layout_mode = 2
+
+[node name="StockLabel" type="Label" parent="VBoxContainer/TabContainer/Fishery" unique_id=112717068]
+layout_mode = 2
+
+[node name="HarvestLabel" type="Label" parent="VBoxContainer/TabContainer/Fishery" unique_id=1350804695]
+layout_mode = 2
+
+[node name="IncomeLabel" type="Label" parent="VBoxContainer/TabContainer/Fishery" unique_id=1055232120]
+layout_mode = 2
+
+[node name="CollapseLabel" type="Label" parent="VBoxContainer/TabContainer/Fishery" unique_id=649021633]
+layout_mode = 2
+
+[node name="HarvestIntensityLabel" type="Label" parent="VBoxContainer/TabContainer/Fishery" unique_id=1889763951]
+layout_mode = 2
+text = "Committee Harvest Intensity"
+
+[node name="FisherySavingsLabel" type="Label" parent="VBoxContainer/TabContainer/Fishery" unique_id=401000001]
+layout_mode = 2
+text = "Fishery Savings: --"
+
+[node name="FisheryMaintenanceLabel" type="Label" parent="VBoxContainer/TabContainer/Fishery" unique_id=401000002]
+layout_mode = 2
+text = "Fishery Maintenance: 0/yr"
+
+[node name="FishRestockBtn" type="Button" parent="VBoxContainer/TabContainer/Fishery" unique_id=401000003]
+layout_mode = 2
+text = "Restock +25"
+
+[node name="FisheryHabBtn" type="Button" parent="VBoxContainer/TabContainer/Fishery" unique_id=401000004]
+layout_mode = 2
+text = "Habitat Lv0/3"
+
+[node name="FisheryEnfBtn" type="Button" parent="VBoxContainer/TabContainer/Fishery" unique_id=401000005]
+layout_mode = 2
+text = "Enf Mod Lv0/3"
+
+[node name="FisheryGearBtn" type="Button" parent="VBoxContainer/TabContainer/Fishery" unique_id=401000006]
+layout_mode = 2
+visible = false
+text = "Sust Gear Lv0/3"
+
+[node name="FisheryHatcheryBtn" type="Button" parent="VBoxContainer/TabContainer/Fishery" unique_id=401000007]
+layout_mode = 2
+visible = false
+text = "Hatchery Program"
+
+[node name="PremiumFisheryBtn" type="Button" parent="VBoxContainer/TabContainer/Fishery" unique_id=401000008]
+layout_mode = 2
+visible = false
+text = "Premium Fishery"
+
+[node name="FisheryMixLabel" type="Label" parent="VBoxContainer/TabContainer/Fishery" unique_id=401000009]
+layout_mode = 2
+text = "Mix: Common 100% / Premium 0%"
+
+[node name="Farm" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=202000001]
+layout_mode = 2
+
+[node name="SoilLabel" type="Label" parent="VBoxContainer/TabContainer/Farm" unique_id=1413344410]
+layout_mode = 2
+
+[node name="FarmYieldLabel" type="Label" parent="VBoxContainer/TabContainer/Farm" unique_id=2007760109]
+layout_mode = 2
+
+[node name="FarmIncomeLabel" type="Label" parent="VBoxContainer/TabContainer/Farm" unique_id=848331682]
+layout_mode = 2
+
+[node name="CropIntensityLabel" type="Label" parent="VBoxContainer/TabContainer/Farm" unique_id=1255771883]
+layout_mode = 2
+text = "Crop Intensity"
+
+[node name="CropIntensitySlider" type="HSlider" parent="VBoxContainer/TabContainer/Farm" unique_id=594705280]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="FertilizerLabel" type="Label" parent="VBoxContainer/TabContainer/Farm" unique_id=117745709]
+layout_mode = 2
+text = "Fertilizer Intensity"
+
+[node name="FertilizerSlider" type="HSlider" parent="VBoxContainer/TabContainer/Farm" unique_id=252948267]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="FarmSavingsLabel" type="Label" parent="VBoxContainer/TabContainer/Farm" unique_id=400000001]
+layout_mode = 2
+text = "Farm Savings: --"
+
+[node name="FarmMaintenanceLabel" type="Label" parent="VBoxContainer/TabContainer/Farm" unique_id=400000002]
+layout_mode = 2
+text = "Farm Maintenance: 0/yr"
+
+[node name="SoilRestoreBtn" type="Button" parent="VBoxContainer/TabContainer/Farm" unique_id=400000003]
+layout_mode = 2
+text = "Soil Restore +20"
+
+[node name="FarmFertBtn" type="Button" parent="VBoxContainer/TabContainer/Farm" unique_id=400000004]
+layout_mode = 2
+text = "Fert Reduction Lv0/3"
+
+[node name="FarmRecBtn" type="Button" parent="VBoxContainer/TabContainer/Farm" unique_id=400000005]
+layout_mode = 2
+text = "Nat Recovery Lv0/3"
+
+[node name="FarmExpand1Btn" type="Button" parent="VBoxContainer/TabContainer/Farm" unique_id=400000006]
+layout_mode = 2
+visible = false
+text = "Additional Parcel"
+
+[node name="FarmExpand2Btn" type="Button" parent="VBoxContainer/TabContainer/Farm" unique_id=400000007]
+layout_mode = 2
+visible = false
+text = "Market Gardens"
+
+[node name="SpecialtyCropBtn" type="Button" parent="VBoxContainer/TabContainer/Farm" unique_id=400000008]
+layout_mode = 2
+visible = false
+text = "Unlock Specialty Crop"
+
+[node name="SpecialtyShareLabel" type="Label" parent="VBoxContainer/TabContainer/Farm" unique_id=400000009]
+layout_mode = 2
+visible = false
+text = "Specialty Share: 0%"
+
+[node name="SpecialtyShareSlider" type="HSlider" parent="VBoxContainer/TabContainer/Farm" unique_id=400000010]
+layout_mode = 2
+visible = false
+max_value = 1.0
+step = 0.05
+value = 0.0
+
+[node name="FarmMixLabel" type="Label" parent="VBoxContainer/TabContainer/Farm" unique_id=400000011]
+layout_mode = 2
+text = "Mix: Wheat 100% / Specialty 0%"
+
+[node name="Forest" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=203000001]
+layout_mode = 2
+
+[node name="TreeStockLabel" type="Label" parent="VBoxContainer/TabContainer/Forest" unique_id=302000004]
+layout_mode = 2
+
+[node name="ForestHarvestLabel" type="Label" parent="VBoxContainer/TabContainer/Forest" unique_id=302000005]
+layout_mode = 2
+
+[node name="FireEventLabel" type="Label" parent="VBoxContainer/TabContainer/Forest" unique_id=302000006]
+layout_mode = 2
+
+[node name="ForestIncomeLabel" type="Label" parent="VBoxContainer/TabContainer/Forest" unique_id=302000007]
+layout_mode = 2
+
+[node name="LoggingIntensityLabel" type="Label" parent="VBoxContainer/TabContainer/Forest" unique_id=302000002]
+layout_mode = 2
+text = "Logging Intensity"
+
+[node name="ForestSavingsLabel" type="Label" parent="VBoxContainer/TabContainer/Forest" unique_id=402000001]
+layout_mode = 2
+text = "Forest Savings: --"
+
+[node name="ForestMaintenanceLabel" type="Label" parent="VBoxContainer/TabContainer/Forest" unique_id=402000002]
+layout_mode = 2
+text = "Forest Maintenance: 0/yr"
+
+[node name="TreeReplantBtn" type="Button" parent="VBoxContainer/TabContainer/Forest" unique_id=402000003]
+layout_mode = 2
+text = "Replant +100"
+
+[node name="ForestFireBtn" type="Button" parent="VBoxContainer/TabContainer/Forest" unique_id=402000004]
+layout_mode = 2
+text = "Fire Red Lv0/3"
+
+[node name="ForestEffBtn" type="Button" parent="VBoxContainer/TabContainer/Forest" unique_id=402000006]
+layout_mode = 2
+visible = false
+text = "Logging Eff Lv0/3"
+
+[node name="ForestLookoutBtn" type="Button" parent="VBoxContainer/TabContainer/Forest" unique_id=402000007]
+layout_mode = 2
+visible = false
+text = "Wildfire Lookout"
+
+[node name="HardwoodProgramBtn" type="Button" parent="VBoxContainer/TabContainer/Forest" unique_id=402000008]
+layout_mode = 2
+visible = false
+text = "Hardwood Program"
+
+[node name="ForestMixLabel" type="Label" parent="VBoxContainer/TabContainer/Forest" unique_id=402000009]
+layout_mode = 2
+text = "Mix: Pulpwood 100% / Hardwood 0%"
+
+[node name="ForestSeedBtn" type="Button" parent="VBoxContainer/TabContainer/Forest" unique_id=402000005]
+layout_mode = 2
+text = "Reseeding Lv0/3"
+
+[node name="TownBudget" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=204000001]
+layout_mode = 2
+
+[node name="TaxRevenueLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000010]
+layout_mode = 2
+
+[node name="EnfBudgetLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000011]
+layout_mode = 2
+
+[node name="MaintBudgetLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000012]
+layout_mode = 2
+
+[node name="LegalBudgetLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000013]
+layout_mode = 2
+
+[node name="SurplusLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000014]
+layout_mode = 2
+
+[node name="EnfShareLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000015]
+layout_mode = 2
+text = "Surplus -> Enforcement: 0.0"
+
+[node name="EnfShareSlider" type="HSlider" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000016]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 0.0
+
+[node name="MaintShareLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000017]
+layout_mode = 2
+text = "Surplus -> Maintenance: 0.0"
+
+[node name="MaintShareSlider" type="HSlider" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000018]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 0.0
+
+[node name="LegalShareLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000019]
+layout_mode = 2
+text = "Surplus -> Legal: 0.0"
+
+[node name="LegalShareSlider" type="HSlider" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000020]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 0.0
+
+[node name="ReserveShareLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000021]
+layout_mode = 2
+text = "Surplus -> Reserve: 1.0"
+
+[node name="ReserveShareSlider" type="HSlider" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000022]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="ReserveFundLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000023]
+layout_mode = 2
+
+[node name="TaxRateLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000002]
+layout_mode = 2
+text = "Tax Rate"
+
+[node name="PWMaintenanceRequiredLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000024]
+layout_mode = 2
+text = "Maintenance Committee: none built"
+
+[node name="PWStatusLabel" type="Label" parent="VBoxContainer/TabContainer/TownBudget" unique_id=301000025]
+layout_mode = 2
+
+[node name="PublicWorks" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=208000001]
+layout_mode = 2
+
+[node name="PWReserveLabel" type="Label" parent="VBoxContainer/TabContainer/PublicWorks" unique_id=306000001]
+layout_mode = 2
+text = "Town Reserve Fund: --"
+
+[node name="PWRequiredLabel" type="Label" parent="VBoxContainer/TabContainer/PublicWorks" unique_id=306000002]
+layout_mode = 2
+text = "Required Upkeep: 0.0 / yr"
+
+[node name="PWNatureTrailsBtn" type="Button" parent="VBoxContainer/TabContainer/PublicWorks" unique_id=404000001]
+layout_mode = 2
+text = "Nature Trails  $15"
+
+[node name="PWTownSquareBtn" type="Button" parent="VBoxContainer/TabContainer/PublicWorks" unique_id=404000002]
+layout_mode = 2
+text = "Town Square  $25"
+
+[node name="PWMunicipalRecordsBtn" type="Button" parent="VBoxContainer/TabContainer/PublicWorks" unique_id=404000003]
+layout_mode = 2
+text = "Municipal Records  $40"
+
+[node name="PWUpgradedRoadsBtn" type="Button" parent="VBoxContainer/TabContainer/PublicWorks" unique_id=404000004]
+layout_mode = 2
+text = "Upgraded Roads  $60"
+
+[node name="PWVisitorCentreBtn" type="Button" parent="VBoxContainer/TabContainer/PublicWorks" unique_id=404000005]
+layout_mode = 2
+visible = false
+text = "Visitor Centre  $35"
+
+[node name="PWCommunityHallBtn" type="Button" parent="VBoxContainer/TabContainer/PublicWorks" unique_id=404000006]
+layout_mode = 2
+visible = false
+text = "Community Hall  $30"
+
+[node name="Mine" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=205000001]
+layout_mode = 2
+
+[node name="MineConfidenceLabel" type="Label" parent="VBoxContainer/TabContainer/Mine" unique_id=303000002]
+layout_mode = 2
+
+[node name="MineRepairLabel" type="Label" parent="VBoxContainer/TabContainer/Mine" unique_id=303000003]
+layout_mode = 2
+
+[node name="MineOpenLabel" type="Label" parent="VBoxContainer/TabContainer/Mine" unique_id=303000004]
+layout_mode = 2
+
+[node name="MineIncomeLabel" type="Label" parent="VBoxContainer/TabContainer/Mine" unique_id=303000005]
+layout_mode = 2
+
+[node name="MineSavingsLabel" type="Label" parent="VBoxContainer/TabContainer/Mine" unique_id=403000001]
+layout_mode = 2
+text = "Mine Savings: --"
+
+[node name="MineMaintenanceLabel" type="Label" parent="VBoxContainer/TabContainer/Mine" unique_id=403000002]
+layout_mode = 2
+text = "Mine Maintenance: 0/yr"
+
+[node name="MinePermitBtn" type="Button" parent="VBoxContainer/TabContainer/Mine" unique_id=403000003]
+layout_mode = 2
+text = "Expedite +6 Repair"
+
+[node name="MineShoreBtn" type="Button" parent="VBoxContainer/TabContainer/Mine" unique_id=403000004]
+layout_mode = 2
+visible = false
+text = "Shoring +20 Cap"
+
+[node name="MineTechBtn" type="Button" parent="VBoxContainer/TabContainer/Mine" unique_id=403000005]
+layout_mode = 2
+visible = false
+text = "Extr Tech Lv0/3"
+
+[node name="MineAutoBtn" type="Button" parent="VBoxContainer/TabContainer/Mine" unique_id=403000006]
+layout_mode = 2
+visible = false
+text = "Auto Sys Lv0/3"
+
+[node name="MineSafetyBtn" type="Button" parent="VBoxContainer/TabContainer/Mine" unique_id=403000007]
+layout_mode = 2
+visible = false
+text = "Safety Infra Lv0/3"
+
+[node name="MineExpandBtn" type="Button" parent="VBoxContainer/TabContainer/Mine" unique_id=403000008]
+layout_mode = 2
+visible = false
+text = "Expansion Shaft"
+
+[node name="HighGradeOreBtn" type="Button" parent="VBoxContainer/TabContainer/Mine" unique_id=403000009]
+layout_mode = 2
+visible = false
+text = "High-Grade Ore"
+
+[node name="MineMixLabel" type="Label" parent="VBoxContainer/TabContainer/Mine" unique_id=403000010]
+layout_mode = 2
+text = "Mix: Base 100% / High-Grade 0%"
+
+[node name="Trust" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=206000001]
+layout_mode = 2
+
+[node name="TrustLabel" type="Label" parent="VBoxContainer/TabContainer/Trust" unique_id=304000002]
+layout_mode = 2
+
+[node name="Satisfaction" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=207000001]
+layout_mode = 2
+
+[node name="FishSatLabel" type="Label" parent="VBoxContainer/TabContainer/Satisfaction" unique_id=305000002]
+layout_mode = 2
+
+[node name="ForestSatLabel" type="Label" parent="VBoxContainer/TabContainer/Satisfaction" unique_id=305000003]
+layout_mode = 2
+
+[node name="MineSatLabel" type="Label" parent="VBoxContainer/TabContainer/Satisfaction" unique_id=305000004]
+layout_mode = 2
+
+[node name="Tourism" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=208000001]
+
+[node name="TourismActiveLabel" type="Label" parent="VBoxContainer/TabContainer/Tourism" unique_id=306000001]
+layout_mode = 2
+text = "Tourism Active: false"
+
+[node name="TourismIncomeLabel" type="Label" parent="VBoxContainer/TabContainer/Tourism" unique_id=306000002]
+layout_mode = 2
+text = "Gross Income: 0.0"
+
+[node name="TourismProgressLabel" type="Label" parent="VBoxContainer/TabContainer/Tourism" unique_id=306000003]
+layout_mode = 2
+text = "Construction Progress: 0.0 / 100"
+
+[node name="HotelSavingsLabel" type="Label" parent="VBoxContainer/TabContainer/Tourism" unique_id=306000004]
+layout_mode = 2
+text = "Hotel Savings: --"
+
+[node name="HotelPermitBtn" type="Button" parent="VBoxContainer/TabContainer/Tourism" unique_id=306000005]
+layout_mode = 2
+visible = false
+text = "Expedite +10 Construction"
+
+[node name="Events" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=209000001]
+layout_mode = 2
+
+[node name="EventCurrentLabel" type="Label" parent="VBoxContainer/TabContainer/Events" unique_id=307000001]
+layout_mode = 2
+text = "Advance a season to roll an event."
+
+[node name="EventHistoryLabel" type="Label" parent="VBoxContainer/TabContainer/Events" unique_id=307000002]
+layout_mode = 2
+text = ""
+
+[node name="NPCs" type="VBoxContainer" parent="VBoxContainer/TabContainer" unique_id=209000002]
+layout_mode = 2
+
+[node name="NpcDirectoryScroll" type="ScrollContainer" parent="VBoxContainer/TabContainer/NPCs" unique_id=308000001]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="NpcDirectoryStack" type="VBoxContainer" parent="VBoxContainer/TabContainer/NPCs/NpcDirectoryScroll" unique_id=308000002]
+layout_mode = 2
+
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/ActionPanel/ButtonGrid/WorkOnFarmBtn" to="." method="_on_work_on_farm_pressed"]
+
+[connection signal="pressed" from="VBoxContainer/ActionPanel/ButtonGrid/ExtractForestBtn" to="." method="_on_extract_forest_pressed"]
+
+[connection signal="pressed" from="VBoxContainer/ActionPanel/ButtonGrid/ExtractFisheryBtn" to="." method="_on_extract_fishery_pressed"]
+
+[connection signal="pressed" from="VBoxContainer/ActionPanel/ButtonGrid/ExtractMineBtn" to="." method="_on_extract_mine_pressed"]
+
+[connection signal="pressed" from="VBoxContainer/ActionPanel/ButtonGrid/VisitTownBtn" to="." method="_on_visit_town_pressed"]
+
+[connection signal="pressed" from="VBoxContainer/ActionPanel/ButtonGrid/VisitHotelBtn" to="." method="_on_visit_hotel_pressed"]
+
+[connection signal="value_changed" from="VBoxContainer/TabContainer/Farm/CropIntensitySlider" to="." method="_on_crop_intensity_slider_value_changed"]
+[connection signal="value_changed" from="VBoxContainer/TabContainer/Farm/FertilizerSlider" to="." method="_on_fertilizer_slider_value_changed"]
+[connection signal="value_changed" from="VBoxContainer/TabContainer/TownBudget/EnfShareSlider" to="." method="_on_enf_share_slider_value_changed"]
+[connection signal="value_changed" from="VBoxContainer/TabContainer/TownBudget/MaintShareSlider" to="." method="_on_maint_share_slider_value_changed"]
+[connection signal="value_changed" from="VBoxContainer/TabContainer/TownBudget/LegalShareSlider" to="." method="_on_legal_share_slider_value_changed"]
+[connection signal="value_changed" from="VBoxContainer/TabContainer/TownBudget/ReserveShareSlider" to="." method="_on_reserve_share_slider_value_changed"]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Farm/SoilRestoreBtn" to="." method="_on_invest_pressed" binds=["soil_restore"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Farm/FarmFertBtn" to="." method="_on_invest_pressed" binds=["farm_fert"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Farm/FarmRecBtn" to="." method="_on_invest_pressed" binds=["farm_rec"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Farm/FarmExpand1Btn" to="." method="_on_invest_pressed" binds=["farm_expand_1"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Farm/FarmExpand2Btn" to="." method="_on_invest_pressed" binds=["farm_expand_2"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Fishery/FishRestockBtn" to="." method="_on_invest_pressed" binds=["fish_restock"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Fishery/FisheryHabBtn" to="." method="_on_invest_pressed" binds=["fishery_hab"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Fishery/FisheryEnfBtn" to="." method="_on_invest_pressed" binds=["fishery_enf"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Forest/TreeReplantBtn" to="." method="_on_invest_pressed" binds=["tree_replant"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Forest/ForestFireBtn" to="." method="_on_invest_pressed" binds=["forest_fire"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Forest/ForestSeedBtn" to="." method="_on_invest_pressed" binds=["forest_seed"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Mine/MinePermitBtn" to="." method="_on_invest_pressed" binds=["mine_permit"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Mine/MineShoreBtn" to="." method="_on_invest_pressed" binds=["mine_shore"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Mine/MineTechBtn" to="." method="_on_invest_pressed" binds=["mine_tech"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Mine/MineAutoBtn" to="." method="_on_invest_pressed" binds=["mine_auto"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/PublicWorks/PWNatureTrailsBtn" to="." method="_on_pw_invest_pressed" binds=["nature_trails"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/PublicWorks/PWTownSquareBtn" to="." method="_on_pw_invest_pressed" binds=["town_square"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/PublicWorks/PWMunicipalRecordsBtn" to="." method="_on_pw_invest_pressed" binds=["municipal_records"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/PublicWorks/PWUpgradedRoadsBtn" to="." method="_on_pw_invest_pressed" binds=["upgraded_roads"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Fishery/FisheryGearBtn" to="." method="_on_invest_pressed" binds=["fishery_gear"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Fishery/FisheryHatcheryBtn" to="." method="_on_invest_pressed" binds=["fishery_hatchery"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Forest/ForestEffBtn" to="." method="_on_invest_pressed" binds=["forest_eff"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Forest/ForestLookoutBtn" to="." method="_on_invest_pressed" binds=["forest_lookout"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Mine/MineSafetyBtn" to="." method="_on_invest_pressed" binds=["mine_safety"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Mine/MineExpandBtn" to="." method="_on_invest_pressed" binds=["mine_expand"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Tourism/HotelPermitBtn" to="." method="_on_invest_pressed" binds=["hotel_permit"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/PublicWorks/PWVisitorCentreBtn" to="." method="_on_pw_invest_pressed" binds=["visitor_centre"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/PublicWorks/PWCommunityHallBtn" to="." method="_on_pw_invest_pressed" binds=["community_hall"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Farm/SpecialtyCropBtn" to="." method="_on_invest_pressed" binds=["specialty_crop"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Fishery/PremiumFisheryBtn" to="." method="_on_invest_pressed" binds=["premium_fishery"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Forest/HardwoodProgramBtn" to="." method="_on_invest_pressed" binds=["hardwood_program"]]
+[connection signal="pressed" from="VBoxContainer/TabContainer/Mine/HighGradeOreBtn" to="." method="_on_invest_pressed" binds=["high_grade_ore"]]
+[connection signal="value_changed" from="VBoxContainer/TabContainer/Farm/SpecialtyShareSlider" to="." method="_on_specialty_share_slider_value_changed"]

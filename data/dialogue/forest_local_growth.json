@@ -1,0 +1,36 @@
+{
+  "npc_id": "forest_local_growth",
+  "display_name": "Roy Booker",
+  "lines": [
+    {"id": "roy_tier_0a", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "Roy Booker, I run the saw down at Cutler's. Forty-two men on the payroll when the logs come in. When they don't, it's nine, and I'm the one who picks the nine."},
+    {"id": "roy_tier_0b", "pool": "tier", "tier": 0, "expression": "warm", "motion": "laugh",
+     "text": "You've got the look of somebody who's been talking to Mabel. Don't worry, she does that to everybody. Come by the mill sometime. I'll show you what a board foot is."},
+    {"id": "roy_tier_1a", "pool": "tier", "tier": 1, "expression": "warm",
+     "text": "Bought forty bur oak off Mabel last week. Planted half up on the ridge where she said, and half down by the mill road where I said."},
+    {"id": "roy_tier_1b", "pool": "tier", "tier": 1, "expression": "neutral",
+     "text": "Frank Dalcourt scales my logs for the state now. We played ball together. Frank couldn't hit a curve in thirty-eight, and I'm not sure he reads a tape any better."},
+    {"id": "roy_tier_2a", "pool": "tier", "tier": 2, "expression": "neutral",
+     "text": "My grandfather came up for the mill in nineteen-oh-nine. My dad ran the edger. My boy sweeps sawdust Saturdays for a quarter, and he's already asking when he gets to run the edger."},
+    {"id": "roy_tier_2b", "pool": "tier", "tier": 2, "expression": "firm", "motion": "shake",
+     "text": "Fella from Des Moines stopped at the mill, said it's a shame to cut such pretty hills. I asked what he does. Insurance. I said tell you what, I'll quit cutting when you quit selling."},
+    {"id": "roy_tier_3a", "pool": "tier", "tier": 3, "expression": "neutral",
+     "text": "Ruth's been after me about the forest committee. I'll tell you what I told her. I'll sit, I'll listen to Mabel, and when somebody forgets about the payroll, I'll remind them."},
+    {"id": "roy_tier_3b", "pool": "tier", "tier": 3, "expression": "warm", "motion": "look_away",
+     "text": "You know, I don't always know when to quit cutting. Payroll always has a reason to cut a little more. Mabel's the one who knows when. That's why I keep buying her trees."},
+
+    {"id": "roy_crisis_fire", "pool": "sector_crisis", "requires": {"crisis": ["forest_fire"]}, "expression": "concerned",
+     "text": "Fire took the north stand. My men want to cut it before the beetles get in, and they're right. Burned timber pays about half. Half's what we've got."},
+    {"id": "roy_crisis_lightning", "pool": "sector_crisis", "requires": {"crisis": ["dry_lightning"]}, "expression": "neutral",
+     "text": "Lena pulled two of my best for fire watch. I'm short on the saw till it rains. Not complaining. Just, if you hear the mill's slow, that's why."},
+
+    {"id": "roy_seated_a", "pool": "seated", "expression": "warm",
+     "text": "First forest meeting. Frank called me 'Mister Booker.' I called him 'Inspector Dalcourt.' We kept that up about six minutes."},
+    {"id": "roy_active_ch0", "pool": "chapter_active", "requires": {"chapter": "farm_solvency"}, "expression": "warm",
+     "text": "Ruth's got you clearing back taxes, huh? Tell you what. If that barn roof needs boards, I'll sell 'em to you at cost. Pay me when you're square."},
+    {"id": "roy_active_ch3", "pool": "chapter_active", "requires": {"chapter": "hotel_resort"}, "expression": "warm", "motion": "laugh",
+     "text": "Miss Mercer's ordering the lodge timber from us. Thirty thousand board feet of white oak. Tell you what, I never said 'yes, ma'am' so fast in my life."},
+    {"id": "roy_outcome_ch2_success", "pool": "chapter_outcome", "requires": {"chapter": "mine_reopening", "outcome": "success"}, "expression": "warm",
+     "text": "Mine needs shoring timber, and they're buying it from us. Three new men on the saw Monday. Come down and listen. You can hear it from the road."}
+  ]
+}

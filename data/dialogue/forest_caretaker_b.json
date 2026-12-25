@@ -1,0 +1,16 @@
+{
+  "npc_id": "forest_caretaker_b",
+  "display_name": "Frank Dalcourt",
+  "lines": [
+    {"id": "frank_council_steady_a", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "Logs scaled, numbers filed. Same as running a saw: if nobody's yelling, it's going fine. Quota's met, and it stays where it is."},
+    {"id": "frank_council_steady_b", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "Board feet are up six percent. Mabel says we cut the wrong trees and the district says we didn't cut enough. So I'd guess I'm about right."},
+    {"id": "frank_council_low", "pool": "council", "requires": {"council": "low"}, "expression": "neutral",
+     "text": "The mill boys call me 'the bureaucrat' now. I ran the head saw nine years. Never mind. The quota keeps the mill doors open, and it stands."},
+    {"id": "frank_council_high", "pool": "council", "requires": {"council": "high"}, "expression": "neutral", "motion": "laugh",
+     "text": "Good season. Roy Booker bought me a beer, so either it was a great season or he wants something. Probably both. Quota's met."},
+    {"id": "frank_council_crisis", "pool": "council", "requires": {"council": "crisis"}, "expression": "neutral",
+     "text": "Burned timber still scales if we get to it before the beetles do. I know how that sounds. The district wants it cut, so we cut it."}
+  ]
+}

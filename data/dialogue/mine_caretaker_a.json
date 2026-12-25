@@ -1,0 +1,16 @@
+{
+  "npc_id": "mine_caretaker_a",
+  "display_name": "Samuel Ortiz",
+  "lines": [
+    {"id": "samuel_council_steady_open", "pool": "council", "requires": {"council": "steady", "mine_open": true}, "expression": "neutral",
+     "text": "The drift's like the hallway in an old farmhouse. Fine to walk down. Not where you'd move a piano. So before I sign: how big a piano are they bringing in?"},
+    {"id": "samuel_council_steady_closed", "pool": "council", "requires": {"council": "steady", "mine_open": false}, "expression": "neutral",
+     "text": "The shaft's sealed, but water keeps rising behind it, like a bathtub with the tap left on. Before anybody talks about opening it: who's paying for the pumps?"},
+    {"id": "samuel_council_low", "pool": "council", "requires": {"council": "low"}, "expression": "neutral",
+     "text": "The men are frustrated. I would be. Is it the waiting they're angry about, or not knowing how long it'll be? Those take different answers."},
+    {"id": "samuel_council_high", "pool": "council", "requires": {"council": "high"}, "expression": "neutral",
+     "text": "Good season. Bill Kovac sent me a thank-you note, which is a little like a mule sending flowers. Did someone make him?"},
+    {"id": "samuel_council_crisis", "pool": "council", "requires": {"council": "crisis"}, "expression": "neutral",
+     "text": "Before anybody talks about fault: who was last down the east drift, and what did they see? Fault can wait an hour."}
+  ]
+}

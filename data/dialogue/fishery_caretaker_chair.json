@@ -1,0 +1,16 @@
+{
+  "npc_id": "fishery_caretaker_chair",
+  "display_name": "Walter Aitken",
+  "lines": [
+    {"id": "walter_council_steady_a", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "The district's catch for the season stands at ninety-eight percent of schedule, which I record without comment, and which I trust the committee will receive without comment, as it is now half past eight."},
+    {"id": "walter_council_steady_b", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "Mrs. Voss has again submitted an independent count, which I have read in full, and which is kept more carefully than our own. It is not, however, a count the district is in a position to accept."},
+    {"id": "walter_council_low", "pool": "council", "requires": {"council": "low"}, "expression": "neutral",
+     "text": "I am aware that the crews are dissatisfied. I would observe only that the district does not set the quota according to satisfaction, and that I would do the crews no kindness by suggesting it might."},
+    {"id": "walter_council_high", "pool": "council", "requires": {"council": "high"}, "expression": "neutral",
+     "text": "The fishery reports both a satisfied membership and a balanced ledger. Having reviewed the page a second time, I shall enter it in the minutes as it stands."},
+    {"id": "walter_council_crisis", "pool": "council", "requires": {"council": "crisis"}, "expression": "neutral",
+     "text": "In light of last season's losses, the district will require a revised schedule. I shall have a draft by Thursday, and I would ask the committee to hold its objections until it has seen one."}
+  ]
+}

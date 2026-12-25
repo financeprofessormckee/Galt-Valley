@@ -1,0 +1,57 @@
+{
+  "npc_id": "tourism_developer",
+  "display_name": "Vivian Mercer",
+  "lines": [
+    {"id": "vivian_cameo_ch1", "pool": "cameo", "requires": {"chapter": "emergency_caretaker", "after": "start"}, "expression": "neutral",
+     "text": "A woman in a camel jacket is photographing the river from your fence line. \"Sorry, the light's... Vivian Mercer. I've got an option on the ridge. I'm just looking. For now.\""},
+    {"id": "vivian_cameo_ch2", "pool": "cameo", "requires": {"chapter": "mine_reopening", "after": "start"}, "expression": "neutral",
+     "text": "Vivian Mercer is at the county office, reading the deed Ridgeline's lawyers just left on the counter. \"They want what's under the hill. I want the view from the top. We could both...\" She stops. \"Never mind.\""},
+    {"id": "vivian_cameo_ch2_out", "pool": "cameo", "requires": {"chapter": "mine_reopening", "after": "outcome"}, "expression": "warm",
+     "text": "Vivian hands you a coffee outside the feed store. \"One question and I'll leave you alone. If you could keep one thing about this valley exactly the way it is, what would it be?\""},
+
+    {"id": "vivian_tier_0a", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "Where does the fog sit in October? Which road floods first? Sorry. Occupational. I'll buy you a coffee at Hanna's for every answer."},
+    {"id": "vivian_tier_0b", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "Mabel Sorensen looked at my site plan and said 'Hm.' Just 'Hm.' I've redrawn the north wing twice since."},
+    {"id": "vivian_tier_1a", "pool": "tier", "tier": 1, "expression": "warm", "motion": "laugh",
+     "text": "You said the heron comes to the east pond at six. I went. She came at ten past, so either you were wrong or she was late. I'm going back Thursday to settle it."},
+    {"id": "vivian_tier_1b", "pool": "tier", "tier": 1, "expression": "neutral",
+     "text": "My backers keep saying 'luxury.' What people will pay eleven dollars a night for here is quiet, good bread and a window on the river. I keep telling them. They keep hearing 'cheap.'"},
+    {"id": "vivian_tier_2a", "pool": "tier", "tier": 2, "expression": "concerned",
+     "text": "Every room on the ridge pays for an acre of... sorry. That's the brochure. The honest version is that I could talk myself into cutting the wrong stand and calling it... Keep an eye on me, would you?"},
+    {"id": "vivian_tier_2b", "pool": "tier", "tier": 2, "expression": "warm",
+     "text": "Ruth made me promise to hire local. I promised. She slid a sheet of paper across the table and waited while I wrote it down and signed it. I've had bank contracts that were looser."},
+    {"id": "vivian_tier_3a", "pool": "tier", "tier": 3, "expression": "warm", "motion": "look_away", "expression_wish": "shy",
+     "text": "I asked Hanna to hold the corner table Thursday. In case you came down. Not that you have to... It's a good table. You can see the whole bend of the river from it."},
+    {"id": "vivian_tier_3b", "pool": "tier", "tier": 3, "expression": "concerned", "motion": "look_away",
+     "text": "When this opens, I'm supposed to move on. Next ridge, next valley. I used to like that part. Mr. Calloway's already sent the next site. It's in Wisconsin. It's very nice."},
+
+    {"id": "vivian_choice_t2", "pool": "choice", "tier": 2, "expression": "neutral",
+     "text": "My backers want a ski run cut down the north face. It would pay for everything else. Be honest with me. What should I keep off that ridge?",
+     "choices": [
+       {"text": "The run. That face holds the whole slope.",
+        "reply": "Mabel said the same thing, only she said it in Latin. All right. I'm crossing it out. I'll find the money somewhere else.",
+        "affection_delta": 3, "motion": "nod"},
+       {"text": "Nothing. Build what pays.",
+        "reply": "That's what I tell myself. It sounds different when you say it. Worse, I think. Or I'm...",
+        "affection_delta": 1},
+       {"text": "Walk it with Mabel and Roy, then decide.",
+        "reply": "Get those two to agree? You're either very wise or very... All right. Sunday. I'll bring sandwiches.",
+        "affection_delta": 2}
+     ]},
+
+    {"id": "vivian_crisis_setback", "pool": "sector_crisis", "requires": {"crisis": ["resort_setback"], "hotel_open": false}, "expression": "concerned", "motion": "lean_in",
+     "text": "The lumber supplier 'forgot' us. Two weeks of framing. Keep smiling, the foreman's watching. Walk me to the car? I'd rather swear somewhere the crew can't hear me."},
+    {"id": "vivian_crisis_slump", "pool": "sector_crisis", "requires": {"crisis": ["tourism_slump"]}, "expression": "concerned",
+     "text": "Bookings are down a third. It's the economy downstate, I know that. I've rearranged the brochures in the lobby twice this morning."},
+
+    {"id": "vivian_active_ch3", "pool": "chapter_active", "requires": {"chapter": "hotel_resort", "hotel_open": false}, "expression": "neutral",
+     "text": "Construction's on schedule, which usually means something's about to go wrong. How's the town? Tell me it's steady. I have to say so in a letter tonight."},
+    {"id": "vivian_outcome_ch3_success", "pool": "chapter_outcome", "requires": {"chapter": "hotel_resort", "outcome": "success"}, "expression": "warm",
+     "text": "A woman from Chicago stood at the river window for twenty minutes this morning, then asked if we had rooms in October. We don't. We're booked through October. I checked the book four times."},
+    {"id": "vivian_outcome_ch3_partial", "pool": "chapter_outcome", "requires": {"chapter": "hotel_resort", "outcome": "partial"}, "expression": "neutral",
+     "text": "We opened. It's not the version in my portfolio. Guests are complaining about the pillows, which means there are guests. I've ordered new pillows."},
+    {"id": "vivian_outcome_ch3_failure", "pool": "chapter_outcome", "requires": {"chapter": "hotel_resort", "outcome": "failure"}, "expression": "concerned",
+     "text": "Nine rooms, a coffee urn and a sign that flickers. Mind the floor, I've just mopped. The backers offered me Wisconsin. I said I'd think about it. I haven't."}
+  ]
+}

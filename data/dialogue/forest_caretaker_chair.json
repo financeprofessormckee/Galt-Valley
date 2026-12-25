@@ -1,0 +1,16 @@
+{
+  "npc_id": "forest_caretaker_chair",
+  "display_name": "Arthur Beckett",
+  "lines": [
+    {"id": "arthur_council_steady_a", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "The stand is coming along about as we planned. Trees don't read our plans, of course — but this year they've been obliging."},
+    {"id": "arthur_council_steady_b", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "Mrs. Sorensen and I differ on the eastern harvest. She's — well. She's probably right. I'll probably sign it. I'd rather the committee heard me say both."},
+    {"id": "arthur_council_low", "pool": "council", "requires": {"council": "low"}, "expression": "neutral",
+     "text": "The mill crews feel the quota pinches. I don't doubt it. I'll put it in my letter to the district. I can — no. I can promise the letter."},
+    {"id": "arthur_council_high", "pool": "council", "requires": {"council": "high"}, "expression": "neutral",
+     "text": "A good season on the hill. I won't promise the next one. Still, the roots are where they ought to be. I'll go that far."},
+    {"id": "arthur_council_crisis", "pool": "council", "requires": {"council": "crisis"}, "expression": "neutral",
+     "text": "After a burn, the ground decides what comes back first. I'd ask the committee to wait a season before deciding anything itself. And to find a little money in the meantime."}
+  ]
+}

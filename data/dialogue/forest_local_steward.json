@@ -1,0 +1,48 @@
+{
+  "npc_id": "forest_local_steward",
+  "display_name": "Mabel Sorensen",
+  "lines": [
+    {"id": "mabel_tier_0a", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "You're the one on the county road place. What have you got along that north field for a windbreak? Nothing? Hm. Come see me in April. Not May. April."},
+    {"id": "mabel_tier_0b", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "Who told you to plant poplar? No, let me guess. Roy. They're fast, I'll give him that. They're also dead in twelve years. I'll set you aside some green ash."},
+    {"id": "mabel_tier_1a", "pool": "tier", "tier": 1, "expression": "warm",
+     "text": "Here, take this trowel. Those flats need thinning. Leave the strongest one in each cell. No, the strongest. That one's just tall."},
+    {"id": "mabel_tier_1b", "pool": "tier", "tier": 1, "expression": "neutral",
+     "text": "Bur oak won't be worth a nickel to a mill for eighty years. Roy knows that. He bought forty from me at a dime apiece. Four dollars for trees he'll never cut."},
+    {"id": "mabel_tier_2a", "pool": "tier", "tier": 2, "expression": "neutral",
+     "text": "Every seed lot I've sold since forty-one is in that ledger. Who bought it, where it went in, whether it lived. Arthur used to keep one like it. I don't know if he still does."},
+    {"id": "mabel_tier_2b", "pool": "tier", "tier": 2, "expression": "concerned",
+     "text": "Lena called at six. Southwest wind, humidity twenty-eight. Help me with these boots. If you've got a shovel in the truck, bring it."},
+    {"id": "mabel_tier_3a", "pool": "tier", "tier": 3, "expression": "neutral",
+     "text": "Ruth wants me on that forest committee. I told her I'd think about it. I've thought about it. I'll need somebody to drive me. The town hall lot's a mess in March."},
+    {"id": "mabel_tier_3b", "pool": "tier", "tier": 3, "expression": "warm", "motion": "nod",
+     "text": "Those red oaks you helped me set out on the bench? Eleven of twelve took. Eleven."},
+
+    {"id": "mabel_choice_t2", "pool": "choice", "tier": 2, "expression": "neutral",
+     "text": "The burn on Hatchet Ridge has cooled. Roy wants white pine in rows: timber in forty years. I want mixed hardwoods, which is slower. What would you put in?",
+     "choices": [
+       {"text": "Roy's pine. The mill needs a future.",
+        "reply": "Hm. Pine in the low ground, then. We'll talk about the rest.",
+        "affection_delta": 1},
+       {"text": "Hardwoods. That slope needs roots.",
+        "reply": "Red oak, bur oak, some basswood for the bees. We plant the first week of April. Wear old clothes.",
+        "affection_delta": 3},
+       {"text": "Pine low, oak high, in strips.",
+        "reply": "Arthur drew it that way once, thirty years ago. Who showed you that? All right. You draw the strips.",
+        "affection_delta": 2, "motion": "lean_in"}
+     ]},
+
+    {"id": "mabel_crisis_lightning", "pool": "sector_crisis", "requires": {"crisis": ["dry_lightning"]}, "expression": "concerned",
+     "text": "Nine strikes on the ridge last night. I counted from the porch. Lena's crew found two still smoldering. If anybody's talking about moving the maintenance money, they can talk to me first."},
+    {"id": "mabel_crisis_fire", "pool": "sector_crisis", "requires": {"crisis": ["forest_fire"]}, "expression": "concerned", "motion": "look_away", "expression_wish": "grief",
+     "text": "It went over the bench and down to the creek. The seed oaks too. I'll need acorns from somewhere else this fall. Arthur might know somewhere."},
+
+    {"id": "mabel_seated_a", "pool": "seated", "expression": "concerned",
+     "text": "Arthur asked after my mother before the meeting. He remembered she's eighty-eight. After that, the quota: four hundred thousand board feet off the east slope."},
+    {"id": "mabel_active_ch3", "pool": "chapter_active", "requires": {"chapter": "hotel_resort"}, "expression": "neutral",
+     "text": "Vivian's surveyor drove stakes through my ginseng on the ridge. She came up and pulled every one herself. In town shoes. I'll give her a few more months."},
+    {"id": "mabel_outcome_ch3_success", "pool": "chapter_outcome", "requires": {"chapter": "hotel_resort", "outcome": "success"}, "expression": "warm",
+     "text": "So they built the thing, and the ridge is still there. Well. I'll go up and look at it in May."}
+  ]
+}

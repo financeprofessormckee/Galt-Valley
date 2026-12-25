@@ -1,0 +1,56 @@
+{
+  "npc_id": "fishery_local_steward",
+  "display_name": "Clara Voss",
+  "lines": [
+    {"id": "clara_tier_0a", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "Mind the knife. You're out at Lewis and Miriam's. Miriam bought smoked buffalo off me every Friday for twenty years. Wasn't even Catholic. She just liked fish."},
+    {"id": "clara_tier_0b", "pool": "tier", "tier": 0, "expression": "neutral", "motion": "look_away",
+     "text": "Can't talk long, I've got a fire going. Buffalo's eighteen cents a pound smoked, if you want some. Come back when it rains. I mend nets when it rains."},
+    {"id": "clara_tier_1a", "pool": "tier", "tier": 1, "expression": "concerned",
+     "text": "Ice went out on the ninth. That's early. Last time it went out that early, the walleye hardly came up at all. Could be nothing."},
+    {"id": "clara_tier_1b", "pool": "tier", "tier": 1, "expression": "warm",
+     "text": "Eli says you bought the whole crew coffee at Hanna's. Thirty cents. Well. Now they'll expect it every Tuesday."},
+    {"id": "clara_tier_2a", "pool": "tier", "tier": 2, "expression": "neutral",
+     "text": "I don't set nets below the Narrows in April. My dad didn't either. Walter's people have a chart that says I could. I've seen the chart. It's a nice chart."},
+    {"id": "clara_tier_2b", "pool": "tier", "tier": 2, "expression": "neutral",
+     "text": "Patricia brought her microscope out Sunday and we looked at gill scrapings on my kitchen table. Clean, mostly. She's coming back in May to look again."},
+    {"id": "clara_tier_2c", "pool": "tier", "tier": 2, "expression": "warm",
+     "text": "Lewis used to fish the Narrows Sunday afternoons, when Miriam thought he was out checking fence. He had a catfish he told about for forty years. It got a little bigger every time."},
+    {"id": "clara_tier_3a", "pool": "tier", "tier": 3, "expression": "neutral",
+     "text": "If Ruth asks me to sit on that committee, I suppose I'll have to. I want Thursday nights off. That's smoking night. You can tell her, when she gets you to ask me. She will."},
+    {"id": "clara_tier_3b", "pool": "tier", "tier": 3, "expression": "warm",
+     "text": "I'm checking lines Saturday at five. You can come if you want. Bring gloves. You don't have to talk."},
+
+    {"id": "clara_choice_t1", "pool": "choice", "tier": 1, "expression": "concerned",
+     "text": "Dry spring, low water. The spawn's going to be thin. If it was up to you, would you close the Narrows to nets this year? The crews would go short.",
+     "choices": [
+       {"text": "Close it.",
+        "reply": "I'd have said the same. Eli won't speak to either of us for a week. That's all right. He has plenty saved up.",
+        "affection_delta": 3, "motion": "nod"},
+       {"text": "Keep it open. People need the money.",
+        "reply": "They do. Hand me that pan.",
+        "affection_delta": 1, "motion": "look_away"},
+       {"text": "I don't know enough yet. What do your notebooks say?",
+        "reply": "Come by Thursday and I'll show you. Bring a lamp. My handwriting went bad after the war.",
+        "affection_delta": 2}
+     ]},
+
+    {"id": "clara_crisis_disease", "pool": "sector_crisis", "requires": {"crisis": ["fish_disease"]}, "expression": "concerned",
+     "text": "There's whitespot in the backwater. Patricia took samples this morning. Don't let anybody buy fingerlings from downstate till she says. That's how we got it in forty-seven."},
+    {"id": "clara_crisis_collapse", "pool": "sector_crisis", "requires": {"crisis": ["fish_collapse"]}, "expression": "concerned", "motion": "slump", "expression_wish": "tired",
+     "text": "Set the lines at five. Pulled them at eight. Nothing on any of them. I'm going back out tomorrow."},
+    {"id": "clara_crisis_price", "pool": "sector_crisis", "requires": {"crisis": ["fish_price_down"]}, "expression": "firm",
+     "text": "Price fell in Chicago. You watch, everybody'll run twice the nets to make the same money. I'm going to smoke what I've got and sit on it till spring."},
+
+    {"id": "clara_seated_a", "pool": "seated", "expression": "neutral",
+     "text": "Walter wrote down every word I said at the meeting and voted the other way. Next meeting I'm bringing my counts."},
+    {"id": "clara_active_ch1", "pool": "chapter_active", "requires": {"chapter": "emergency_caretaker"}, "expression": "neutral",
+     "text": "Ruth's after getting a local back on the committees. I hope she does it. I hope it isn't me. It'll be me."},
+    {"id": "clara_active_ch3", "pool": "chapter_active", "requires": {"chapter": "hotel_resort"}, "expression": "neutral",
+     "text": "The hotel woman wants forty pounds of smoked buffalo a week for her dining room. Forty. I've never had a standing order that size. I told her I'd think about it."},
+    {"id": "clara_outcome_ch1_success", "pool": "chapter_outcome", "requires": {"chapter": "emergency_caretaker", "outcome": "success"}, "expression": "warm",
+     "text": "Eli's telling everybody the review went our way because of him. I'm letting him."},
+    {"id": "clara_outcome_ch2_success", "pool": "chapter_outcome", "requires": {"chapter": "mine_reopening", "outcome": "success"}, "expression": "firm",
+     "text": "So the mine's running. Good for Bill. You tell whoever minds those tailing ponds I'll be out there with a jar the first of every month."}
+  ]
+}

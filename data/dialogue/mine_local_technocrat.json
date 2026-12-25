@@ -1,0 +1,50 @@
+{
+  "npc_id": "mine_local_technocrat",
+  "display_name": "Josephine “Jo” Bell",
+  "lines": [
+    {"id": "jo_tier_0a", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "Josephine Bell. I won't shake, I've been in the fan housing. I keep the fans running in the old mine. Someone has to. You're the new farmer. Do you keep books?"},
+    {"id": "jo_tier_0b", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "The north drift takes on about two hundred gallons an hour. The pump moves two-forty when it's working. It works about four days in five. You can do the arithmetic."},
+    {"id": "jo_tier_1a", "pool": "tier", "tier": 1, "expression": "warm", "motion": "nod",
+     "text": "You asked me what the repairs cost, and then you asked what happens if we don't make them. Most people only ask the first one."},
+    {"id": "jo_tier_1b", "pool": "tier", "tier": 1, "expression": "neutral",
+     "text": "Miss Armitage brought me a section of the east drift she'd drawn at night school. She had the timber spacing right. I told her so. She didn't say anything for a while."},
+    {"id": "jo_tier_2a", "pool": "tier", "tier": 2, "expression": "firm",
+     "text": "Before anybody goes back down, I want the fans paid for, then the pumps, then the timber. Four hundred and ten dollars, all told. The inspection after that."},
+    {"id": "jo_tier_2b", "pool": "tier", "tier": 2, "expression": "neutral",
+     "text": "Mr. Rourke disputes my estimates at every meeting. Then he telephones me at home on Thursday to ask for them. I've started having them ready on Thursdays."},
+    {"id": "jo_tier_3a", "pool": "tier", "tier": 3, "expression": "firm",
+     "text": "If you need someone on the mine committee, I'll serve. I'll bring the ledgers. Mr. Kovac will say I'm slow. He'll be right. I'll still be slow."},
+    {"id": "jo_tier_3b", "pool": "tier", "tier": 3, "expression": "warm", "motion": "look_away",
+     "text": "My father went down in thirty-four and came back up. Most of them did, that year. Not the Hruska brothers. That's why the schedule is slow."},
+
+    {"id": "jo_choice_t2", "pool": "choice", "tier": 2, "expression": "concerned",
+     "text": "Mr. Kovac wants the north drift worked this year. The fans are three hundred dollars short. If it were your decision, would you work it now or wait until they're paid for?",
+     "choices": [
+       {"text": "Wait. Air first.",
+        "reply": "Thank you. Would you mind telling him that yourself? He hears it better from someone who isn't me.",
+        "affection_delta": 3},
+       {"text": "Work it, but cap the crew until the fans are in.",
+        "reply": "Eight men, not twenty. I'll cost it out tonight. If the numbers hold, I can live with that.",
+        "affection_delta": 2},
+       {"text": "Work it now. The town can't wait.",
+        "reply": "I understand. I'll write out what we'd be trading for the time. It's a short list. None of it is money.",
+        "affection_delta": 0}
+     ]},
+
+    {"id": "jo_crisis_cavein", "pool": "sector_crisis", "requires": {"crisis": ["mine_cave_in"]}, "expression": "concerned", "expression_wish": "shaken",
+     "text": "The old level came down at two this morning. Everyone is out. I counted them twice. I'm going to count them again. After that we find out why."},
+    {"id": "jo_crisis_legal", "pool": "sector_crisis", "requires": {"crisis": ["legal_setback"]}, "expression": "neutral",
+     "text": "The judge stayed the permit again. Another season of briefs. Meanwhile the water's up four feet in the north drift. I'm going to go check the pump."},
+
+    {"id": "jo_seated_a", "pool": "seated", "expression": "warm",
+     "text": "Mr. Rourke asked me to read my figures to the committee. Out loud, in the room. I had them ready."},
+    {"id": "jo_active_ch2", "pool": "chapter_active", "requires": {"chapter": "mine_reopening"}, "expression": "neutral",
+     "text": "Ridgeline's window closes on a fixed date. Every week the lawyers aren't working is a week we don't get back. I've made a calendar. It's on the wall at the hoist house."},
+    {"id": "jo_outcome_ch2_failure", "pool": "chapter_outcome", "requires": {"chapter": "mine_reopening", "outcome": "failure"}, "expression": "concerned",
+     "text": "Ridgeline's gone. We'll open small: fourteen men, the old fans, my schedule. I'm sorry for Mr. Kovac. I'm not sorry it's slow."},
+    {"id": "jo_outcome_ch2_success", "pool": "chapter_outcome", "requires": {"chapter": "mine_reopening", "outcome": "success"}, "expression": "warm", "motion": "laugh",
+     "text": "New fans, a new hoist and an inspection budget. Mr. Kovac brought me a cake. I had two slices. He thinks I had one."}
+  ]
+}

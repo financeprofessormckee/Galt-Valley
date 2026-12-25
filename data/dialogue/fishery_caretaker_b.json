@@ -1,0 +1,16 @@
+{
+  "npc_id": "fishery_caretaker_b",
+  "display_name": "Morris Byers",
+  "lines": [
+    {"id": "morris_council_steady_a", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "The count is within tolerance. The upper half of tolerance. Actually, sorry, the middle. It's in the middle. I'll correct the sheet."},
+    {"id": "morris_council_steady_b", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "The last time the river ran this high in March was the eleventh of March, nineteen twenty-six. I looked it up. I don't know that it's relevant. I thought someone should have it."},
+    {"id": "morris_council_low", "pool": "council", "requires": {"council": "low"}, "expression": "neutral", "motion": "look_away",
+     "text": "The crews aren't... I should say, the mood is... Well. I board with the Navarros. Mrs. Navarro gave me a very small portion of potatoes on Tuesday."},
+    {"id": "morris_council_high", "pool": "council", "requires": {"council": "high"}, "expression": "neutral",
+     "text": "It was a good season. Eli thanked me at supper on Sunday. He didn't say what for. I've decided not to ask."},
+    {"id": "morris_council_crisis", "pool": "council", "requires": {"council": "crisis"}, "expression": "neutral", "motion": "slump",
+     "text": "Under the circumstances I recounted twice. I got the same number both times. I'd hoped I wouldn't."}
+  ]
+}

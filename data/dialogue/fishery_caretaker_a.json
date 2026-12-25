@@ -1,0 +1,16 @@
+{
+  "npc_id": "fishery_caretaker_a",
+  "display_name": "Patricia Rusk",
+  "lines": [
+    {"id": "patricia_council_steady_a", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "Water's clear. Ice plant's running. Nobody coughing at the cannery. Somebody fix the drain on the north dock before that changes. Next item."},
+    {"id": "patricia_council_steady_b", "pool": "council", "requires": {"council": "steady"}, "expression": "neutral",
+     "text": "Walter's asked for a report on my report. Here it is. One page. It says 'see report.'"},
+    {"id": "patricia_council_low", "pool": "council", "requires": {"council": "low"}, "expression": "neutral",
+     "text": "Crews are sullen. Sullen crews skip the wash-down, and then my telephone rings. Somebody fix the mood or I'm ordering more soap."},
+    {"id": "patricia_council_high", "pool": "council", "requires": {"council": "high"}, "expression": "neutral",
+     "text": "Morale's up. Hand-washing's up. Not sure yet which one caused the other. I'll want another season to find out."},
+    {"id": "patricia_council_crisis", "pool": "council", "requires": {"council": "crisis"}, "expression": "neutral",
+     "text": "Nobody restocks until I've tested the water. Nobody sells out of the backwater until I've looked at the fish. That's it. Next item."}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "npc_id": "fishery_local_labor",
+  "display_name": "Elias “Eli” Navarro",
+  "lines": [
+    {"id": "eli_tier_0a", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "Eli Navarro, I'm on Clara's boats, and if you want Clara she's at the smokehouse, and if you want work we haven't got any, and if you want me, well, here I am. What can I do for you?"},
+    {"id": "eli_tier_0b", "pool": "tier", "tier": 0, "expression": "neutral",
+     "text": "We've got Morris Byers boarding at our place, the fish counter, you met him? Every night at supper he tells my mother how many pounds came off the river. She just keeps putting potatoes on his plate."},
+    {"id": "eli_tier_1a", "pool": "tier", "tier": 1, "expression": "warm", "motion": "laugh",
+     "text": "Six boats out Tuesday and six boats back, and nobody fell in, and Clara only hollered at me twice, and the second time wasn't even my fault. Best day all year."},
+    {"id": "eli_tier_1b", "pool": "tier", "tier": 1, "expression": "neutral",
+     "text": "The capital sent us a pamphlet on how to tie a net knot. With drawings. Ramon's been tying that knot since before the pamphlet man was born. He framed it. It's in the outhouse."},
+    {"id": "eli_tier_2a", "pool": "tier", "tier": 2, "expression": "neutral",
+     "text": "Clara thinks about the fish, and good, somebody should. The Aho brothers have a baby coming in June and a boat payment in May. Somebody's got to think about that too. That's me, I guess."},
+    {"id": "eli_tier_2b", "pool": "tier", "tier": 2, "expression": "concerned",
+     "text": "When they cut the quota, I'm the one who goes around to the houses. You'd think it gets easier. Mrs. Delgado makes me coffee every time, every single time, and I sit there and drink it."},
+    {"id": "eli_tier_3a", "pool": "tier", "tier": 3, "expression": "warm",
+     "text": "Ruth asked if I'd sit on the committee and I said only if I can bring my own chair, because those town hall chairs, have you sat in one? Anyway. Yes. Tell her yes."},
+    {"id": "eli_tier_3b", "pool": "tier", "tier": 3, "expression": "neutral", "motion": "look_away",
+     "text": "See this medal? My dad's. Dredge crew, thirty-one. So when I get loud about the winches, that's why. Okay. Enough of that."},
+
+    {"id": "eli_crisis_disease", "pool": "sector_crisis", "requires": {"crisis": ["fish_disease"]}, "expression": "concerned",
+     "text": "We're throwing half of them back sick, and the guys want to know do they get paid for fish nobody can sell, and I said I'd ask somebody. So I'm asking. Do they?"},
+    {"id": "eli_crisis_collapse", "pool": "sector_crisis", "requires": {"crisis": ["fish_collapse"]}, "expression": "concerned", "motion": "slump", "expression_wish": "grim",
+     "text": "We tied up the boats this morning. Eleven guys. I don't know what to tell them yet."},
+    {"id": "eli_crisis_price", "pool": "sector_crisis", "requires": {"crisis": ["fish_price_down"]}, "expression": "neutral",
+     "text": "Price fell. Bill came by to laugh at me and ended up lending me ten bucks. If he tells you that story he'll get it wrong. He'll say twenty."},
+
+    {"id": "eli_seated_a", "pool": "seated", "expression": "warm",
+     "text": "First meeting. I wore the good jacket. Morris wore his good jacket too, so we kind of nodded at each other. Walter didn't notice either jacket."},
+    {"id": "eli_active_ch0", "pool": "chapter_active", "requires": {"chapter": "farm_solvency"}, "expression": "warm",
+     "text": "So Ruth's got you paying off back taxes? Ha! Welcome to the valley. Come on, coffee at Hanna's is a nickel and it's terrible, I'll show you."},
+    {"id": "eli_active_ch2", "pool": "chapter_active", "requires": {"chapter": "mine_reopening"}, "expression": "neutral",
+     "text": "Bill says when the mine opens his guys'll make twice what we make, so I said okay, then you're buying. He started explaining something about wages. I wasn't listening. I was ordering."},
+    {"id": "eli_outcome_ch0_failure", "pool": "chapter_outcome", "requires": {"chapter": "farm_solvency", "outcome": "failure"}, "expression": "warm",
+     "text": "I heard Ruth paid your taxes. Hey. Don't. My family's been carried by half this town at one time or another. You'll carry somebody later."}
+  ]
+}

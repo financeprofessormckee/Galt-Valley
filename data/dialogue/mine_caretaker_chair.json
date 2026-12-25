@@ -1,0 +1,16 @@
+{
+  "npc_id": "mine_caretaker_chair",
+  "display_name": "Cecil Rourke",
+  "lines": [
+    {"id": "cecil_council_steady_open", "pool": "council", "requires": {"council": "steady", "mine_open": true}, "expression": "neutral",
+     "text": "The permit remains in good standing, provided the inspection schedule holds and provided nothing unforeseen occurs. I'll ask the clerk to record it in those words."},
+    {"id": "cecil_council_steady_closed", "pool": "council", "requires": {"council": "steady", "mine_open": false}, "expression": "neutral",
+     "text": "The shaft remains sealed under permit. Should the town wish to reopen it, the conditions are listed on page four. Each of them is necessary."},
+    {"id": "cecil_council_low", "pool": "council", "requires": {"council": "low"}, "expression": "neutral", "motion": "lean_in",
+     "text": "There's talk among the men. I knew most of their fathers. Talk doesn't concern me. Hurry concerns me."},
+    {"id": "cecil_council_high", "pool": "council", "requires": {"council": "high"}, "expression": "neutral",
+     "text": "A satisfactory season. Miss Bell's figures were correct. I'll enter that in the minutes, provided she doesn't ask me to read it aloud."},
+    {"id": "cecil_council_crisis", "pool": "council", "requires": {"council": "crisis"}, "expression": "neutral",
+     "text": "Following last season, the office will require a full inspection before any further work. It is a condition, not a penalty. I'd like the minutes to say so."}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "npc_id": "mine_caretaker_b",
+  "display_name": "Helen Armitage",
+  "lines": [
+    {"id": "helen_council_steady_open", "pool": "council", "requires": {"council": "steady", "mine_open": true}, "expression": "neutral",
+     "text": "Show me the load diagram. Not the summary, the diagram. Yes. Yes, this one's fine. I'll sign."},
+    {"id": "helen_council_steady_closed", "pool": "council", "requires": {"council": "steady", "mine_open": false}, "expression": "neutral",
+     "text": "I've redrawn the old workings from three sets of maps. Two of them are wrong. Here, hold that corner. It's quicker if I show you."},
+    {"id": "helen_council_low", "pool": "council", "requires": {"council": "low"}, "expression": "neutral",
+     "text": "The crews want answers faster. So do I. I'm drawing up a schedule that shows the work, not just the dates, so they can see where we are."},
+    {"id": "helen_council_high", "pool": "council", "requires": {"council": "high"}, "expression": "neutral",
+     "text": "Good season. Miss Bell's ventilation plan held exactly as drawn. I said it would, in March. I'd like that in the minutes."},
+    {"id": "helen_council_crisis", "pool": "council", "requires": {"council": "crisis"}, "expression": "neutral",
+     "text": "I'll need the shift log, the timber invoices and the east-drift section by tonight. Show me where it failed and I'll show you why."}
+  ]
+}

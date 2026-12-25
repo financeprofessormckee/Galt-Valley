@@ -1,0 +1,794 @@
+{
+	"Balanced": {
+		"1": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"11": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"19": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"23": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"3": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"31": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"42": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"47": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"59": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"7": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		}
+	},
+	"Borderline": {
+		"1": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "partial",
+			"ch4": "success"
+		},
+		"11": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"19": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"23": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "partial",
+			"ch4": "success"
+		},
+		"3": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"31": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"42": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"47": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"59": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"7": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		}
+	},
+	"Charter (no restore)": {
+		"1": {
+			"ch0": "partial",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"11": {
+			"ch0": "partial",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"19": {
+			"ch0": "partial",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"23": {
+			"ch0": "partial",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"3": {
+			"ch0": "partial",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"31": {
+			"ch0": "partial",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"42": {
+			"ch0": "partial",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"47": {
+			"ch0": "partial",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"59": {
+			"ch0": "partial",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"7": {
+			"ch0": "partial",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		}
+	},
+	"Extractive": {
+		"1": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"11": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"19": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"23": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"3": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"31": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"42": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"47": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"59": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"7": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		}
+	},
+	"Farm-focused": {
+		"1": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"11": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"19": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"23": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"3": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"31": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"42": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"47": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"59": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"7": {
+			"ch0": "success",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		}
+	},
+	"Lapsed-restorer": {
+		"1": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"11": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"19": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"23": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "partial"
+		},
+		"3": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"31": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"42": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"47": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"59": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"7": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "partial"
+		}
+	},
+	"Mine-focused": {
+		"1": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"11": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"19": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"23": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"3": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"31": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"42": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"47": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"59": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"7": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		}
+	},
+	"Naive/passive": {
+		"1": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"11": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"19": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"23": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"3": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"31": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"42": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"47": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"59": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		},
+		"7": {
+			"ch0": "failure",
+			"ch1": "failure",
+			"ch2": "failure",
+			"ch3": "failure",
+			"ch4": "failure"
+		}
+	},
+	"Prosperous-neglecter": {
+		"1": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"11": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"19": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "partial"
+		},
+		"23": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"3": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"31": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"42": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"47": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"59": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"7": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		}
+	},
+	"Resort-builder": {
+		"1": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"11": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"19": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"23": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"3": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"31": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"42": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"47": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"59": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"7": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "success",
+			"ch3": "success",
+			"ch4": "success"
+		}
+	},
+	"Restorer": {
+		"1": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"11": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"19": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"23": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "partial"
+		},
+		"3": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"31": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"42": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"47": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"59": {
+			"ch0": "partial",
+			"ch1": "success",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "success"
+		},
+		"7": {
+			"ch0": "partial",
+			"ch1": "partial",
+			"ch2": "partial",
+			"ch3": "success",
+			"ch4": "partial"
+		}
+	}
+}
