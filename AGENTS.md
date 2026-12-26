@@ -20,7 +20,7 @@ Read [README.md](README.md) first for how the game is played and tested. If you 
 - `scripts/RandomEventsModel.gd` is the only source of chance.
 - Models return dictionaries. Keep it that way.
 - The game must keep working when a picture or recording is missing.
-- The dialogue is being edited elsewhere. Report a bad line in an issue instead of changing it.
+- Report a single bad line of dialogue in an issue instead of changing it. A full revision, one character at a time, is welcome as a draft pull request from lxr-token-coop members, following the coop's story notes for this game.
 - Pictures, recordings and the license are changed by the owner. Report problems with them as issues.
 - Some comments cite design documents (ROADMAP, DESIGN and others) that aren't in this repository. Ask in an issue if you need what one says.
 - Leave `docs/` out of pull requests. The owner rebuilds it after merging.
