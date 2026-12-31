@@ -232,9 +232,9 @@ func _ready():
 	dialogue_ui.setup(self)
 	music_manager = MusicManagerScript.new()
 	music_manager.setup(self)
+	# The debt comes first, so the chapter's opening snapshot already shows it.
+	savings.farm_savings = -40.0
 	chapter.start_chapter("farm_solvency", chapter_tab_ui.build_snapshot())
-	if chapter.current_chapter_id == "farm_solvency":
-		savings.farm_savings = -40.0
 	committees_tab_ui.build_tab()
 	chapter_tab_ui.build_tab()
 	chapter_tab_ui.build_clock()

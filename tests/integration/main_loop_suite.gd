@@ -18,6 +18,8 @@ func run(h) -> Dictionary:
 	_case_presentation_boot(h, m)
 	h.assert_eq("boot: chapter is farm_solvency", "farm_solvency", String(m.chapter.current_chapter_id))
 	h.assert_close("boot: farm_savings seeded at -40", -40.0, float(m.savings.farm_savings))
+	h.assert_close("boot: the chapter snapshot shows the debt", -40.0, float(m.chapter.last_snapshot.farm_savings))
+	h.assert_eq("boot: the debt objective starts as a warning", "warning", String(m.chapter.get_ui_state().objectives[0].status))
 	_case_dialogue(h)
 	var order: Array = [String(m.chapter.current_chapter_id)]
 	var resolved: Dictionary = {}
