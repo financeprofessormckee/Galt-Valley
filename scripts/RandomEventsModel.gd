@@ -144,6 +144,16 @@ func roll_season(season: int, state: Dictionary) -> Dictionary:
 		history.pop_front()
 	return result
 
+# One number from -1 to 1 for each good. Drawn from a side stream seeded by the event
+# stream's position, so prices neither change which events come nor need saving.
+func roll_prices(goods: Array) -> Dictionary:
+	var side := RandomNumberGenerator.new()
+	side.seed = hash("prices %d" % rng.state)
+	var rolls: Dictionary = {}
+	for good in goods:
+		rolls[good] = side.randf_range(-1.0, 1.0)
+	return rolls
+
 func serialize() -> Dictionary:
 	# rng.state is a 64-bit value; store as String to avoid JSON float precision loss.
 	return {"rng_state": str(rng.state), "history": history.duplicate(true)}

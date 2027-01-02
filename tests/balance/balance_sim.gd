@@ -28,6 +28,7 @@ const PublicWorksScript = preload("res://scripts/PublicWorksModel.gd")
 const DebtScript = preload("res://scripts/DebtModel.gd")
 const HotelScript = preload("res://scripts/HotelModel.gd")
 const RandomEventsScript = preload("res://scripts/RandomEventsModel.gd")
+const MarketScript = preload("res://scripts/MarketModel.gd")
 const NPCScript = preload("res://scripts/NPCModel.gd")
 const CompositionScript = preload("res://scripts/CommitteeCompositionModel.gd")
 const TraitsScript = preload("res://scripts/CommitteeTraitModel.gd")
@@ -47,6 +48,7 @@ var public_works
 var debt
 var hotel
 var random_events
+var market
 var events_enabled: bool = true
 var npc
 var committee_traits
@@ -87,6 +89,7 @@ func _init(rng_seed: int = 12345) -> void:
 	hotel = HotelScript.new()
 	random_events = RandomEventsScript.new()
 	random_events.rng.seed = rng_seed
+	market = MarketScript.new()
 	npc = NPCScript.new()
 	committee_traits = TraitsScript.new()
 	composition = CompositionScript.new(npc)
@@ -300,6 +303,13 @@ func _advance_season() -> void:
 	season = (season + 1) % 4
 	if season == 0:
 		year += 1
+	# Prices for the coming season, as in main.gd _on_button_pressed(). Without events they stay at 1.
+	if events_enabled:
+		market.advance(random_events.roll_prices(market.GOODS))
+		fishery.fish_price = market.price("fish")
+		forest.wood_price = market.price("timber")
+		mine.ore_price = market.price("ore")
+		farm.crop_price = market.price("produce")
 
 
 func _realize_season(strategy: Dictionary) -> void:

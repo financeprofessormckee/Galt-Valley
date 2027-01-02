@@ -41,6 +41,7 @@ static func build_save_dict(ctx: Dictionary) -> Dictionary:
 			"hotel": models["hotel"].serialize(),
 			"public_works": models["public_works"].serialize(),
 			"random_events": models["random_events"].serialize(),
+			"market": models["market"].serialize(),
 			"npc": models["npc"].serialize(),
 			"composition": models["composition"].serialize(),
 			"chapter": models["chapter"].serialize(),
@@ -70,6 +71,7 @@ static func apply_models(parsed: Dictionary, models: Dictionary) -> void:
 	models["hotel"].deserialize(m.get("hotel", {}))
 	models["public_works"].deserialize(m.get("public_works", {}))
 	models["random_events"].deserialize(m.get("random_events", {}))
+	models["market"].deserialize(m.get("market", {}))
 	models["npc"].deserialize(m.get("npc", {}))
 	models["composition"].deserialize(m.get("composition", {}))
 	models["chapter"].deserialize(m.get("chapter", {}))

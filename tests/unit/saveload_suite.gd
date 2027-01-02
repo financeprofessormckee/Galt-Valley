@@ -251,10 +251,12 @@ func run(h) -> Dictionary:
 		"savings": SavingsModelScript.new(), "surplus_allocation": SurplusAllocationModelScript.new(),
 		"hotel": HotelModelScript.new(), "public_works": PublicWorksModelScript.new(),
 		"random_events": RandomEventsModelScript.new(), "npc": restored_npc,
+		"market": preload("res://scripts/MarketModel.gd").new(),
 		"composition": CommitteeCompositionModelScript.new(restored_npc),
 		"chapter": ChapterModelScript.new(),
 	}
 	SaveGameServiceScript.apply_models(old_save, restored_models)
+	h.assert_close("a save from before prices moved opens at the usual price", 1.0, restored_models["market"].price("fish"))
 	for i in old_ids.size():
 		h.assert_close("legacy affection migrated " + old_ids[i], float(i + 11),
 			restored_npc.get_affection(new_ids[i]))

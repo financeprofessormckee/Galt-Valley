@@ -21,6 +21,7 @@ func run(h) -> Dictionary:
 	h.assert_close("boot: the chapter snapshot shows the debt", -40.0, float(m.chapter.last_snapshot.farm_savings))
 	h.assert_eq("boot: the debt objective starts as a warning", "warning", String(m.chapter.get_ui_state().objectives[0].status))
 	_case_dialogue(h)
+	_case_prices(h)
 	var order: Array = [String(m.chapter.current_chapter_id)]
 	var resolved: Dictionary = {}
 	var saveload_done: bool = false
@@ -209,6 +210,34 @@ func _case_dialogue(h) -> void:
 	h.assert_false("dialogue: loading closes the box", ui.is_open())
 	h.assert_true("dialogue: loading forgets what was said", ui.heard.is_empty())
 	h.assert_false("dialogue: nothing is saved", m._serialize_game().has("dialogue"))
+	m.free()
+
+
+# Prices change when a season begins, hold through it, reach every model, and survive a load.
+func _case_prices(h) -> void:
+	var m = _spawn()
+	h.assert_eq("prices: the first season is at the usual price", "Extract Fishery ($12)", String(m.extract_fishery_btn.text))
+	_play_season(m)
+	var fish: float = m.market.price("fish")
+	h.assert_true("prices: a new season moves them", absf(fish - 1.0) > 0.0001)
+	h.assert_close("prices: fishery is paid the market price", fish, m.fishery.fish_price)
+	h.assert_close("prices: forest is paid the market price", m.market.price("timber"), m.forest.wood_price)
+	h.assert_close("prices: mine is paid the market price", m.market.price("ore"), m.mine.ore_price)
+	h.assert_close("prices: farm is paid the market price", m.market.price("produce"), m.farm.crop_price)
+	h.assert_eq("prices: the screen shows them", m.market.describe(), String(m.market_label.text))
+	h.assert_eq("prices: the button shows what a catch earns", "Extract Fishery ($%d)" % roundi(12.0 * fish), String(m.extract_fishery_btn.text))
+	var m2 = _spawn()
+	m2._deserialize_game(_json(m))
+	h.assert_close("prices: a load restores them to the models", fish, m2.fishery.fish_price)
+	m2.free()
+	for i in range(3):
+		m._on_work_on_farm_pressed()
+	m._on_button_pressed()
+	h.assert_close("prices: they hold for the whole season", fish, m.fishery.fish_price)
+	var old_save: Dictionary = _json(m)
+	old_save["models"].erase("market")
+	m._deserialize_game(old_save)
+	h.assert_close("prices: an older save opens at the usual price", 1.0, m.fishery.fish_price)
 	m.free()
 
 
