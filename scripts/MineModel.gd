@@ -18,6 +18,8 @@ const DEPRECIATION_RATE: float = 4.0
 const MAINTENANCE_EFFICIENCY: float = 0.5
 const MAINTENANCE_TARGET: float = 100.0
 
+var ore_price: float = 1.0
+
 const BASE_PREM     := 0.15
 const ALPHA_PREM    := 0.40
 const BETA_PREM     := 0.30
@@ -36,7 +38,7 @@ func apply_player_extract() -> Dictionary:
 		return {"stock_delta": 0.0, "income": 0.0}
 	var amount: float = minf(PLAYER_EXTRACT_CAPACITY, mine_capacity)
 	mine_capacity -= amount
-	var income: float = (amount / PLAYER_EXTRACT_CAPACITY) * PLAYER_EXTRACT_PRICE
+	var income: float = (amount / PLAYER_EXTRACT_CAPACITY) * PLAYER_EXTRACT_PRICE * ore_price
 	return {"stock_delta": amount, "income": income}
 
 func apply_shoestring(ceiling: float) -> void:
@@ -82,7 +84,7 @@ func update_year(legal_budget: float, institutional_multiplier: float, tech_leve
 		var current_efficiency: float = MAINTENANCE_EFFICIENCY + 0.15 * auto_level
 		mine_capacity = clampf(mine_capacity + maintenance_spending * current_efficiency, 0.0, capacity_ceiling)
 		var effective_base_income: float = base_income + 10.0 * tech_level
-		var base_capacity_income: float = effective_base_income * (mine_capacity / 100.0)
+		var base_capacity_income: float = effective_base_income * (mine_capacity / 100.0) * ore_price
 		staple_income  = base_capacity_income * (1.0 - effective_premium_share)
 		premium_income = base_capacity_income * effective_premium_share * PREMIUM_INCOME_MULT * premium_event_mult
 		var gross_income: float = staple_income + premium_income

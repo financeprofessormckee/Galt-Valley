@@ -17,6 +17,8 @@ This is a **beta**. The campaign is complete, but it needs players. [Tell me wha
 
 Fish and timber grow back slowly. Taking more than they can replace pays well for a while.
 
+Fish, timber, ore and produce change price each season. The line above the calendar shows what they fetch now, and the price holds until the season ends.
+
 ## Your save
 
 Choose **Save** at the start of a season, before your first action. There is one save, and saving again replaces it. Your browser holds the save, so clearing its site data erases it. It keeps a log of your progress there too, which is never sent anywhere.
@@ -52,7 +54,7 @@ After the first import (`godot --headless --path . --editor --import`), run:
 godot --headless --path . --script res://tests/run_all.gd
 ```
 
-Expect 1,277 passed and 0 failed.
+Expect 1,320 passed and 0 failed.
 
 ## Contributing
 

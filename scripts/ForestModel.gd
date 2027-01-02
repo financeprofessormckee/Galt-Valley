@@ -40,7 +40,7 @@ const PLAYER_EXTRACT_PRICE:  float = 12.0
 func apply_player_extract() -> Dictionary:
 	var amount: float = minf(PLAYER_EXTRACT_AMOUNT, tree_stock)
 	tree_stock -= amount
-	var income: float = (amount / PLAYER_EXTRACT_AMOUNT) * PLAYER_EXTRACT_PRICE
+	var income: float = (amount / PLAYER_EXTRACT_AMOUNT) * PLAYER_EXTRACT_PRICE * wood_price
 	return {"stock_delta": amount, "income": income}
 
 func update_year(forest_satisfaction: float, trust: float, institutional_multiplier: float, seed_level: int = 0, income_multiplier: float = 1.0, eff_level: int = 0, premium_event_mult: float = 1.0, committee_profile: Dictionary = {}) -> Dictionary:

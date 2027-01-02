@@ -12,6 +12,12 @@ func setup(m: Control) -> void:
 func at_season_boundary() -> bool:
 	return main.action_economy.current_week == 1 and main.action_economy.actions_used == 0 and not main.action_economy.is_council_phase()
 
+func build_market_label() -> void:
+	main.market_label = Label.new()
+	var panel: Node = main.slot_progress_label.get_parent()
+	panel.add_child(main.market_label)
+	panel.move_child(main.market_label, main.slot_progress_label.get_index() + 1)
+
 func work_on_farm_pressed() -> void:
 	if main.action_economy.is_week_complete():
 		return
@@ -80,6 +86,10 @@ func refresh() -> void:
 	var council: bool = main.action_economy.is_council_phase()
 	main.current_slot_label.text = "This action: " + ("— Council Phase —" if council else main.action_economy.current_slot_label())
 	main.slot_progress_label.text = ("Council Phase — allocate surplus and approve investments, then Begin Next Season" if council else main.action_economy.slot_progress_label())
+	main.market_label.text = main.market.describe()
+	main.extract_forest_btn.text = "Extract Forest ($%d)" % roundi(ForestModel.PLAYER_EXTRACT_PRICE * main.forest.wood_price)
+	main.extract_fishery_btn.text = "Extract Fishery ($%d)" % roundi(FisheryModel.PLAYER_EXTRACT_PRICE * main.fishery.fish_price)
+	main.extract_mine_btn.text = "Extract Mine ($%d)" % roundi(MineModel.PLAYER_EXTRACT_PRICE * main.mine.ore_price)
 	var week_done: bool = main.action_economy.is_week_complete()
 	var actions_locked: bool = council or week_done
 	main.work_on_farm_btn.disabled = actions_locked

@@ -14,6 +14,7 @@ const SUITES: Array = [
 	"res://tests/unit/chapter_suite.gd",
 	"res://tests/unit/hotel_suite.gd",
 	"res://tests/unit/random_events_suite.gd",
+	"res://tests/unit/market_suite.gd",
 	"res://tests/unit/saveload_suite.gd",
 	"res://tests/unit/asset_catalog_suite.gd",
 	"res://tests/unit/background_state_resolver_suite.gd",

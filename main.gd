@@ -19,6 +19,8 @@ var public_works
 var debt
 var hotel
 var random_events
+var market
+var market_label: Label
 var action_economy
 var npc
 var committee_traits
@@ -211,6 +213,7 @@ func _ready():
 	debt = preload("res://scripts/DebtModel.gd").new()
 	hotel = preload("res://scripts/HotelModel.gd").new()
 	random_events = preload("res://scripts/RandomEventsModel.gd").new()
+	market = preload("res://scripts/MarketModel.gd").new()
 	action_economy = preload("res://scripts/ActionEconomyModel.gd").new()
 	npc = preload("res://scripts/NPCModel.gd").new()
 	committee_traits = preload("res://scripts/CommitteeTraitModel.gd").new()
@@ -239,6 +242,7 @@ func _ready():
 	chapter_tab_ui.build_tab()
 	chapter_tab_ui.build_clock()
 	_add_header_buttons()
+	action_panel_ui.build_market_label()
 	npc_tab_ui.build_directory()
 	npc_tab_ui.wire_visit_menus()
 	background_manager.setup(self)
@@ -556,6 +560,8 @@ func _on_button_pressed() -> void:
 		season = (season + 1) % 4
 		if season == 0:
 			year += 1
+		market.advance(random_events.roll_prices(market.GOODS))
+		_apply_prices()
 		action_economy.reset()
 		dialogue_ui.on_new_season()
 		music_manager.offer_cue("season_turn")
@@ -576,6 +582,12 @@ func _on_button_pressed() -> void:
 		action_economy.advance_week()
 	_update_action_panel()
 	update_investment_buttons()
+
+func _apply_prices() -> void:
+	fishery.fish_price = market.price("fish")
+	forest.wood_price = market.price("timber")
+	mine.ore_price = market.price("ore")
+	farm.crop_price = market.price("produce")
 
 func _on_work_on_farm_pressed() -> void:
 	action_panel_ui.work_on_farm_pressed()
@@ -726,6 +738,7 @@ func _model_refs() -> Dictionary:
 		"trust": trust, "satisfaction": satisfaction, "savings": savings,
 		"surplus_allocation": surplus_allocation, "hotel": hotel,
 		"public_works": public_works, "random_events": random_events,
+		"market": market,
 		"npc": npc, "composition": composition, "chapter": chapter,
 	}
 
@@ -793,6 +806,7 @@ func _on_load_pressed() -> void:
 
 func _deserialize_game(parsed: Dictionary) -> void:
 	SaveGameService.apply_models(parsed, _model_refs())
+	_apply_prices()
 	year = int(parsed.get("year", year))
 	season = int(parsed.get("season", season))
 	chapter_flags = (parsed.get("chapter_flags", {})).duplicate(true)
